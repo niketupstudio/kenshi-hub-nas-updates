@@ -7,15 +7,15 @@ IMPORTANT: This file was signed by Sparkle. Any modifications to this file requi
     <description>Kenshi Hub NAS 软件更新</description>
     <sparkle:bundleIdentifier>com.vibecontext.hub.nas</sparkle:bundleIdentifier>
     <item>
-      <title>Kenshi Hub NAS 0.1.142</title>
-      <pubDate>Mon, 30 Nov 2026 03:18:12 +0000</pubDate>
-      <sparkle:version>142</sparkle:version>
-      <sparkle:shortVersionString>0.1.142</sparkle:shortVersionString>
+      <title>Kenshi Hub NAS 0.1.144</title>
+      <pubDate>Mon, 30 Nov 2026 07:07:12 +0000</pubDate>
+      <sparkle:version>144</sparkle:version>
+      <sparkle:shortVersionString>0.1.144</sparkle:shortVersionString>
       <sparkle:minimumSystemVersion>14.0.0</sparkle:minimumSystemVersion>
-      <enclosure url="https://niketupstudio.github.io/kenshi-hub-nas-updates/team-pilot/Kenshi-Hub-NAS-0.1.142-macOS.zip" length="12363106" type="application/octet-stream" sparkle:edSignature="ABKmLbAGhaGL8fvucMBwx8ImpAU3Ug3dpqMOoPUKipLiarc5UQJOjgX2Pgr9Vg0yYNhMexDwo/ejJb9/jUiVAA=="></enclosure>
+      <enclosure url="https://niketupstudio.github.io/kenshi-hub-nas-updates/team-pilot/Kenshi-Hub-NAS-0.1.144-macOS.zip" length="13695693" type="application/octet-stream" sparkle:edSignature="CBx3TbGxBL3J7Y+aF5BMJ5Wzvw5m3G0bFcQiytqqIKyfXH4q3Ay2VaLFJb3FZ6hcj2IZ1NUj0VAgsbEz8oDLBw=="></enclosure>
     </item>
   </channel>
 </rss><!-- sparkle-signatures:
-edSignature: +wc7QsMqqeq3SUE9liiyaRW0GVQnbJ3oacuTl3YKBhehHuumOvZEgGKLa/aWbxEVwc1lMIogZ97hWEV10GcZDw==
+edSignature: YqkAZNKSaRbG5csPeLt9j0ORzWBMA48e5+tx3Fk7fxWBEmrBOhWiQAzANwZ4XZx5OjyPb+JKM0MeGrGvFM7jBg==
 length: 1289
 -->
