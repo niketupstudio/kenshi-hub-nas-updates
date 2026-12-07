@@ -7,15 +7,16 @@ IMPORTANT: This file was signed by Sparkle. Any modifications to this file requi
     <description>Kenshi Hub NAS 软件更新</description>
     <sparkle:bundleIdentifier>com.vibecontext.hub.nas</sparkle:bundleIdentifier>
     <item>
-      <title>Kenshi Hub NAS 0.1.154</title>
-      <pubDate>Fri, 04 Dec 2026 09:00:36 +0000</pubDate>
-      <sparkle:version>154</sparkle:version>
-      <sparkle:shortVersionString>0.1.154</sparkle:shortVersionString>
+      <title>Kenshi Hub NAS 0.2.1</title>
+      <pubDate>Mon, 07 Dec 2026 04:25:26 +0000</pubDate>
+      <sparkle:version>201</sparkle:version>
+      <sparkle:shortVersionString>0.2.1</sparkle:shortVersionString>
       <sparkle:minimumSystemVersion>14.0.0</sparkle:minimumSystemVersion>
-      <enclosure url="https://niketupstudio.github.io/kenshi-hub-nas-updates/team-pilot/Kenshi-Hub-NAS-0.1.154-macOS.zip" length="96521965" type="application/octet-stream" sparkle:edSignature="HWA4yY8mi71SOzx5kZEwOvPeX5gjky7iY6eTcSg2d7PeSUqHwmB4l2ZEE0Qog3C20beYdceIw4gvIqe0jh61Cw=="></enclosure>
+      <description>&lt;ul&gt;&lt;li&gt;素材页新增文件夹入口。全部和星标可直接在 Finder 查看同一层的素材。&lt;/li&gt;&lt;li&gt;支持多小组、单人和整组同步。同步需要成员同意，收录默认关闭。&lt;/li&gt;&lt;li&gt;同步素材在本机保存，可拖出并在 Finder 定位。&lt;/li&gt;&lt;li&gt;设置窗口、顶栏和悬浮预览快捷键可以调整。&lt;/li&gt;&lt;li&gt;Hub 以轻量包更新。Render 内核通过渲染设置单独管理。&lt;/li&gt;&lt;/ul&gt;</description>
+      <enclosure url="https://niketupstudio.github.io/kenshi-hub-nas-updates/team-pilot/Kenshi-Hub-NAS-0.2.1-macOS.zip" length="16713820" type="application/octet-stream" sparkle:edSignature="6hWnqAfOLWh3xk8pg5h3z78sNm0k9SHgHCEHOd05gUc1XmowqXNyFCFijqo/0TJ9ryV3bGwqoaEwv+yN0/5dCQ=="></enclosure>
     </item>
   </channel>
 </rss><!-- sparkle-signatures:
-edSignature: 7SY6t8TGGllVMxrMP4Os2z22szQFDL5i2IO5spueVAMNN9YxeSPUtxmskgiSGKN9cIvHV5zOnyyTIdVq52YhBg==
-length: 1289
+edSignature: Frz0mPd63PEhq78TK9fOW16mES0qDVaGE+tdZLYKXqbmxSQ7hWV9SxHtDVs8/rhmq2H7+8aYoLd6bonJOnT5Ag==
+length: 1821
 -->
