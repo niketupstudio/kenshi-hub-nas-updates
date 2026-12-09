@@ -7,16 +7,16 @@ IMPORTANT: This file was signed by Sparkle. Any modifications to this file requi
     <description>Kenshi Hub NAS 软件更新</description>
     <sparkle:bundleIdentifier>com.vibecontext.hub.nas</sparkle:bundleIdentifier>
     <item>
-      <title>Kenshi Hub NAS 0.2.2</title>
-      <pubDate>Tue, 08 Dec 2026 06:36:03 +0000</pubDate>
-      <sparkle:version>202</sparkle:version>
-      <sparkle:shortVersionString>0.2.2</sparkle:shortVersionString>
+      <title>Kenshi Hub NAS 0.2.3</title>
+      <pubDate>Wed, 09 Dec 2026 08:20:35 +0000</pubDate>
+      <sparkle:version>203</sparkle:version>
+      <sparkle:shortVersionString>0.2.3</sparkle:shortVersionString>
       <sparkle:minimumSystemVersion>14.0.0</sparkle:minimumSystemVersion>
-      <description>&lt;ul&gt;&lt;li&gt;「全部」「同步」「指定」可直接使用默认本机目录。设置显示当前路径和历史位置，改选后旧素材仍留在原处。&lt;/li&gt;&lt;li&gt;「指定」无需入组即可本机使用。已有小组共享绑定可继续使用，未完成的共享操作留在原绑定。&lt;/li&gt;&lt;li&gt;「全部」可拖入素材或用 ⌘V 粘贴，也可在空页开启自动收录。&lt;/li&gt;&lt;li&gt;悬浮头像提供标准、大、特大三档，大小和位置可分别恢复默认。&lt;/li&gt;&lt;li&gt;连按两次左 Command 展开或收起 Hub。跨应用使用需授权输入监控，也可在快捷键设置中改用 ⌃⌥H。&lt;/li&gt;&lt;li&gt;Render 继续作为可选的独立组件。已有兼容内核可继续使用，也可在渲染设置中单独管理。&lt;/li&gt;&lt;/ul&gt;</description>
-      <enclosure url="https://niketupstudio.github.io/kenshi-hub-nas-updates/team-pilot/Kenshi-Hub-NAS-0.2.2-macOS.zip" length="16988465" type="application/octet-stream" sparkle:edSignature="ABh5aSnwKhxHVZ0L+PCPDkl9Q5jd8iZU85qXlGO+67FGZa+n0eVNbN4ihc8JYI2bjHRfjBv0gaaeXrr9OoOxCA=="></enclosure>
+      <description>&lt;ul&gt;&lt;li&gt;HTML 默认导出 4K60。使用 Render 0.5.1 可同时导出两份，后续任务自动排队。可单独取消排队或进行中的导出，下一份会自动补位。&lt;/li&gt;&lt;li&gt;无法确定 HTML 时长时，可以填写秒数后导出，也可选择 10 秒预览。&lt;/li&gt;&lt;li&gt;Apple 芯片 Mac 可在「设置 → 渲染」安装或更新独立的 Render 0.5.1。&lt;/li&gt;&lt;/ul&gt;</description>
+      <enclosure url="https://niketupstudio.github.io/kenshi-hub-nas-updates/team-pilot/Kenshi-Hub-NAS-0.2.3-macOS.zip" length="17354247" type="application/octet-stream" sparkle:edSignature="NfEvBf2I7eONAzsv19+0jKNZhvHdaz8ia8oTVHvqCuucmNJQ48wjgZfzOE/AOzo7OEYgIs4HxCBdJJUvgd1DDA=="></enclosure>
     </item>
   </channel>
 </rss><!-- sparkle-signatures:
-edSignature: FnFfDvBQdYiitQLVpYMtt0807KE2piSfiK0rWDvQzOvANx+s7X0f2qLqt994Yj3PofvZSsftjPA7E2WIm3RmBA==
-length: 2161
+edSignature: o+ydbJsknmuaSiCtF6Icr6ehxaqYFnyK8yWgoJsFrEQoJ22BIeqxQzy1itKYDwFLxAYCfklWJ+HwpREGAM5/CQ==
+length: 1743
 -->
