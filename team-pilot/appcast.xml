@@ -7,16 +7,21 @@ IMPORTANT: This file was signed by Sparkle. Any modifications to this file requi
     <description>Kenshi Hub NAS 软件更新</description>
     <sparkle:bundleIdentifier>com.vibecontext.hub.nas</sparkle:bundleIdentifier>
     <item>
-      <title>Kenshi Hub NAS 0.2.4</title>
-      <pubDate>Wed, 09 Dec 2026 09:23:15 +0000</pubDate>
-      <sparkle:version>204</sparkle:version>
-      <sparkle:shortVersionString>0.2.4</sparkle:shortVersionString>
+      <title>Kenshi Hub NAS 0.2.5</title>
+      <pubDate>Thu, 10 Dec 2026 09:01:59 +0000</pubDate>
+      <sparkle:version>205</sparkle:version>
+      <sparkle:shortVersionString>0.2.5</sparkle:shortVersionString>
       <sparkle:minimumSystemVersion>14.0.0</sparkle:minimumSystemVersion>
-      <description>&lt;ul&gt;&lt;li&gt;导出需要切换兼容路径时，原任务会显示切换原因、发生时的帧号，以及是否需要从头渲染。&lt;/li&gt;&lt;li&gt;Apple 芯片 Mac 可在「设置 → 渲染」更新独立的 Render 0.5.2。非视频素材的页面遇到 Metal 取帧超时时，已完成的帧会保留，后续帧改用位图继续取帧。&lt;/li&gt;&lt;/ul&gt;</description>
-      <enclosure url="https://niketupstudio.github.io/kenshi-hub-nas-updates/team-pilot/Kenshi-Hub-NAS-0.2.4-macOS.zip" length="17360829" type="application/octet-stream" sparkle:edSignature="EMC2ZXJaTR9dlXzq/ZihsFwvf4KvEBB9dCgfuw/ZN9wbYTSvZQ6XNeWqbYzFVP3pmYRFd+9x5XosL03EmeuBDA=="></enclosure>
+      <description>&lt;ul&gt;
+&lt;li&gt;同一项目有多个顶层 HTML 时可先选入口，按需记住默认页，之后也可从右键菜单重新选择。&lt;/li&gt;
+&lt;li&gt;渲染进度集中在底栏，可收起、调整等待任务顺序，多选 HTML 一次导出 4K MP4。成片入库后可点完成勾定位或直接拖出。&lt;/li&gt;
+&lt;li&gt;素材类型固定在卡片右侧，长标题渐隐。Apple 芯片 Mac 可在「设置 → 渲染」另行安装或更新 Kenshi Render Core 0.6.0，改善网页帧源和时长确认。&lt;/li&gt;
+&lt;/ul&gt;
+&lt;p&gt;&lt;a href="https://niketupstudio.github.io/kenshi-hub-nas-updates/team-pilot/self-test/0.2.5/announcement.html"&gt;查看小组更新说明及双页 HTML 自测示例&lt;/a&gt;&lt;/p&gt;</description>
+      <enclosure url="https://niketupstudio.github.io/kenshi-hub-nas-updates/team-pilot/Kenshi-Hub-NAS-0.2.5-macOS.zip" length="17886273" type="application/octet-stream" sparkle:edSignature="7AZTBvcRvuAFI6lywYD+px6aAcWMD/8d2LsN64SAbP2+ADwArIlZ7os8vLudotrLn0fOapsi/cwYT0n0Z0hqBA=="></enclosure>
     </item>
   </channel>
 </rss><!-- sparkle-signatures:
-edSignature: qyKEFDclRGxi7q9A+EqgETDfNsCmtr80khLT+SodOCiGN2OkxpnlQPd8+otAnDvaMvkakYYt8vSEy7Bkwc6oBA==
-length: 1698
+edSignature: spqJKkTOpS1fDzoGArIoo/0e/M+lE55yp93Gnlm9XwL6LwdiMGDq7TXnZZfU6l2cHHneZpWrNXfDqJNlXnyADw==
+length: 2064
 -->

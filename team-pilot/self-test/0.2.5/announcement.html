@@ -1,0 +1,59 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Kenshi Hub NAS 0.2.5 · Mac 小组更新</title>
+<style>
+  :root { color-scheme: light dark; font-family: -apple-system, BlinkMacSystemFont, "PingFang SC", "Microsoft YaHei", sans-serif; --surface: #fffdf8; --text: #342e29; --secondary: #70645a; --line: #d8cfc2; --accent: #5257a5; --accent-text: #fff; }
+  @media (prefers-color-scheme: dark) { :root { --surface: #34302b; --text: #f0e7dd; --secondary: #c5b6a8; --line: #60554b; --accent: #a6aaf0; --accent-text: #242442; } }
+  body { margin: 0; padding: 32px 22px; background: var(--surface); color: var(--text); font-size: 16px; line-height: 1.66; }
+  main { max-width: 690px; margin: auto; }
+  header { margin-bottom: 27px; }
+  h1 { margin: 1px 0 5px; font-size: clamp(28px,6vw,40px); line-height: 1.18; letter-spacing: -.037em; }
+  .label, .support { color: var(--secondary); font-size: 14px; }
+  section { padding: 16px 0 18px; border-top: 1px solid var(--line); }
+  h2 { margin: 0 0 8px; font-size: 20px; }
+  ul, ol { margin: 6px 0 0; padding-inline-start: 1.3em; }
+  li + li { margin-top: 8px; }
+  p { margin: 5px 0 9px; }
+  a { color: var(--accent); text-underline-offset: .16em; }
+  .download { display: inline-block; padding: 5px 11px; background: var(--accent); color: var(--accent-text); border-radius: 7px; text-decoration: none; font-size: 14px; font-weight: 650; margin: 3px 0 8px; }
+  a:focus-visible { outline: 2px solid var(--accent); outline-offset: 4px; }
+  code { font: .94em ui-monospace, monospace; }
+</style>
+</head>
+<body>
+<main>
+  <header>
+    <p class="label">Mac 小组更新 · 构建 205</p>
+    <h1>Kenshi Hub NAS 0.2.5</h1>
+    <p>HTML 项目可以记住默认入口。多个项目可以一次入队，并调整等待顺序。</p>
+  </header>
+
+  <section>
+    <h2>更新应用与渲染核心</h2>
+    <p>在 Hub 的「设置 → 通用」点「检查更新…」。更新后在同一页核对版本为 0.2.5（205）。</p>
+    <p>如果需要导出 HTML，Apple 芯片 Mac 可在「设置 → 渲染」单独下载或更新 <strong>Kenshi Render Core 0.6.0</strong>，在「渲染核心」卡上核对版本。已有核心也可继续使用。</p>
+    <p class="support">0.6.0 增加官方 HyperFrames 路径，其他页面可走 Chromium 兼容路径，并改善网页帧源重绘和时长建议。需要确认时长时，可采用提示的秒数、手动填写，或选 10 秒预览。</p>
+  </section>
+
+  <section>
+    <h2>用示例试一次</h2>
+    <a class="download" href="Kenshi-Hub-Entry-Sample.zip" download>下载双页 HTML 示例 ZIP</a>
+    <p class="support">两页都是 2 秒动画，可离线运行。请先解压，用解压后的文件夹测试选择入口。</p>
+    <ol>
+      <li><strong>选入口。</strong> 将解压后的 <code>Kenshi-Hub-Entry-Sample</code> 文件夹拖入「全部」。右键该素材，点「导出 4K 视频」。首次选橙色 <code>alternate.html</code>，保持「记为此项目的默认入口」未勾选。完成后再次导出，应再次询问。</li>
+      <li><strong>记住与重选。</strong> 第二次勾选该选项并选橙色页。下次普通导出应直接使用它。右键从「渲染 (Beta) → 重新选择 HTML 入口…」进入，取消勾选并选蓝色 <code>index.html</code>。再普通导出时应恢复询问。</li>
+      <li><strong>批量与进度。</strong> 将两份 HTML 和 <code>README.txt</code> 各自拖入「全部」，多选后右键点「渲染所选素材」。预期提交两份 4K MP4，文本跳过。多加几份 HTML 副本可试等待调序。点等待项详情可移到最前、上移或下移，超过四个任务可从 <code>+N</code> 查看。右侧箭头可收起整行，底栏计数可再展开。</li>
+      <li><strong>定位成片。</strong> 看到完成勾后，点击可在「全部」定位，拖动完成勾可把视频拖到 Finder。取消拖出会保留完成勾。示例的蓝色页和橙色页各为 2 秒，输出 3840 × 2160、60 帧/秒。</li>
+    </ol>
+  </section>
+
+  <section>
+    <h2>素材卡类型</h2>
+    <p>类型固定在色条右侧。长标题只在末端渐隐，右侧类型仍完整显示。没有标题的截图、剪贴板纯文本或 Markdown 仍可看到 PNG、TXT 或 MD。</p>
+  </section>
+</main>
+</body>
+</html>
