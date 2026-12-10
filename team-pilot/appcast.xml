@@ -7,21 +7,22 @@ IMPORTANT: This file was signed by Sparkle. Any modifications to this file requi
     <description>Kenshi Hub NAS 软件更新</description>
     <sparkle:bundleIdentifier>com.vibecontext.hub.nas</sparkle:bundleIdentifier>
     <item>
-      <title>Kenshi Hub NAS 0.2.5</title>
-      <pubDate>Thu, 10 Dec 2026 09:01:59 +0000</pubDate>
-      <sparkle:version>205</sparkle:version>
-      <sparkle:shortVersionString>0.2.5</sparkle:shortVersionString>
+      <title>Kenshi Hub NAS 0.2.6</title>
+      <pubDate>Thu, 10 Dec 2026 09:54:45 +0000</pubDate>
+      <sparkle:version>206</sparkle:version>
+      <sparkle:shortVersionString>0.2.6</sparkle:shortVersionString>
       <sparkle:minimumSystemVersion>14.0.0</sparkle:minimumSystemVersion>
-      <description>&lt;ul&gt;
-&lt;li&gt;同一项目有多个顶层 HTML 时可先选入口，按需记住默认页，之后也可从右键菜单重新选择。&lt;/li&gt;
-&lt;li&gt;渲染进度集中在底栏，可收起、调整等待任务顺序，多选 HTML 一次导出 4K MP4。成片入库后可点完成勾定位或直接拖出。&lt;/li&gt;
-&lt;li&gt;素材类型固定在卡片右侧，长标题渐隐。Apple 芯片 Mac 可在「设置 → 渲染」另行安装或更新 Kenshi Render Core 0.6.0，改善网页帧源和时长确认。&lt;/li&gt;
+      <description>&lt;h2&gt;Kenshi Hub NAS 0.2.6&lt;/h2&gt;
+&lt;ul&gt;
+&lt;li&gt;「设置 → 渲染」新增本机并发测试和档位选择。较高档位需经过本机实测。&lt;/li&gt;
+&lt;li&gt;Apple 芯片 Mac 可在「设置 → 渲染」检查 Kenshi Render Core 0.6.1。测试素材使用程序内置短片。&lt;/li&gt;
+&lt;li&gt;保留现有项目默认入口、渲染排队及诊断流程。&lt;/li&gt;
 &lt;/ul&gt;
-&lt;p&gt;&lt;a href="https://niketupstudio.github.io/kenshi-hub-nas-updates/team-pilot/self-test/0.2.5/announcement.html"&gt;查看小组更新说明及双页 HTML 自测示例&lt;/a&gt;&lt;/p&gt;</description>
-      <enclosure url="https://niketupstudio.github.io/kenshi-hub-nas-updates/team-pilot/Kenshi-Hub-NAS-0.2.5-macOS.zip" length="17886273" type="application/octet-stream" sparkle:edSignature="7AZTBvcRvuAFI6lywYD+px6aAcWMD/8d2LsN64SAbP2+ADwArIlZ7os8vLudotrLn0fOapsi/cwYT0n0Z0hqBA=="></enclosure>
+&lt;p&gt;&lt;a href="https://niketupstudio.github.io/kenshi-hub-nas-updates/team-pilot/self-test/0.2.6/announcement.html"&gt;查看更新和自测步骤&lt;/a&gt;&lt;/p&gt;</description>
+      <enclosure url="https://niketupstudio.github.io/kenshi-hub-nas-updates/team-pilot/Kenshi-Hub-NAS-0.2.6-macOS.zip" length="18002339" type="application/octet-stream" sparkle:edSignature="52R1OqXlCMActd4nth1vOTsy/1PzDmuio/tX2QIGIdKsH+Ow4zQT8iP0DjITiaNNRwCbOG5oHXhYdV6aGXv3Dw=="></enclosure>
     </item>
   </channel>
 </rss><!-- sparkle-signatures:
-edSignature: spqJKkTOpS1fDzoGArIoo/0e/M+lE55yp93Gnlm9XwL6LwdiMGDq7TXnZZfU6l2cHHneZpWrNXfDqJNlXnyADw==
-length: 2064
+edSignature: TffSP7Cyt1PB9gZt4pugSH3+agoqAzbBpI2b7CHWH+IIUWNoznXz9k5nCoC4g2hEKUqSUhuUIAlAQ9Y8dM68BQ==
+length: 1903
 -->

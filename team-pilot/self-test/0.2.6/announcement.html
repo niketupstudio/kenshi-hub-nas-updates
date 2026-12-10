@@ -1,0 +1,20 @@
+<!doctype html>
+<html lang="zh-CN">
+<head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>Kenshi Hub NAS 0.2.6 小组更新</title></head>
+<body>
+<main>
+<h1>Kenshi Hub NAS 0.2.6</h1>
+<p>本次更新提供按本机实测选择渲染并发档位，并发布独立的 Kenshi Render Core 0.6.1。</p>
+<h2>在 Apple 芯片 Mac 上自测</h2>
+<ol>
+<li>更新 Hub 后打开「设置 → 渲染」，将渲染核心更新到 0.6.1。</li>
+<li>等当前导出和排队任务完成，接电后运行「并发性能」里的本机测试。</li>
+<li>查看测试结果和可选档位，再选择自动或已通过测试的档位。机器的电源、内存压力和热状态会影响实际并发。</li>
+</ol>
+<p>支持共享队列且至少有 16 GiB 内存的 Mac，在状态正常时可以同时导出两条视频。三路和四路需要通过本机实测。多个任务提交后仍可单独取消，队列会自动补位。自测样片和临时视频会清理，性能档案保存在这台 Mac。</p>
+<p>本次独立渲染核心签名包适用于 Apple 芯片 Mac。</p>
+<h2>检查既有项目</h2>
+<p><a href="Kenshi-Hub-Entry-Sample.zip" download>下载 HTML 双入口自测样片</a>。解压后导入文件夹，在导出时选择一个入口，确认 4K60 成片能正常播放。正式素材可以继续使用既有入口、排队和诊断流程。</p>
+</main>
+</body>
+</html>
