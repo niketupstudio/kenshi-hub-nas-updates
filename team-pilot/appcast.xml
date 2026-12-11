@@ -7,24 +7,23 @@ IMPORTANT: This file was signed by Sparkle. Any modifications to this file requi
     <description>Kenshi Hub NAS 软件更新</description>
     <sparkle:bundleIdentifier>com.vibecontext.hub.nas</sparkle:bundleIdentifier>
     <item>
-      <title>Kenshi Hub NAS 0.2.9</title>
-      <pubDate>Fri, 11 Dec 2026 07:50:02 +0000</pubDate>
-      <sparkle:version>209</sparkle:version>
-      <sparkle:shortVersionString>0.2.9</sparkle:shortVersionString>
+      <title>Kenshi Hub NAS 0.2.10</title>
+      <pubDate>Fri, 11 Dec 2026 09:27:41 +0000</pubDate>
+      <sparkle:version>210</sparkle:version>
+      <sparkle:shortVersionString>0.2.10</sparkle:shortVersionString>
       <sparkle:minimumSystemVersion>14.0.0</sparkle:minimumSystemVersion>
-      <description>&lt;h2&gt;Kenshi Hub NAS 0.2.9&lt;/h2&gt;
+      <description>&lt;p&gt;&lt;strong&gt;Kenshi Hub NAS 0.2.10（210）&lt;/strong&gt;&lt;/p&gt;
 &lt;ul&gt;
-&lt;li&gt;点一次「更新最新版」，Hub 重启后给已启用的 Render 检查并下载兼容新版。&lt;/li&gt;
-&lt;li&gt;内核仍独立签名分发。未安装、已停用或没有适用新版的设备跳过下载。&lt;/li&gt;
+&lt;li&gt;全部、星标、指定和同步支持右键置顶或放到顶端。新素材可以超过临时提顶的卡片。&lt;/li&gt;
+&lt;li&gt;重复复制完全相同的素材会直接定位原卡，同窗拖回不会新增卡片。&lt;/li&gt;
+&lt;li&gt;拖动悬浮头像后按新落点展开，原窗口范围内恢复原位，贴边和跨屏时自动适配。&lt;/li&gt;
 &lt;/ul&gt;
-&lt;h3&gt;快速自测&lt;/h3&gt;
-&lt;ol&gt;
-&lt;li&gt;在「设置 → 渲染」查看内核版本，再用一份短 HTML 验证导出。&lt;/li&gt;
-&lt;/ol&gt;</description>
-      <enclosure url="https://niketupstudio.github.io/kenshi-hub-nas-updates/team-pilot/Kenshi-Hub-NAS-0.2.9-macOS.zip" length="18722370" type="application/octet-stream" sparkle:edSignature="EH171a3j6j6Li4XZt8inDYiAET8peCb5R6RC6x3/iduGTPY3yJclwEIjub0cKLe22dglRn/3CEei1yZY/WwMAw=="></enclosure>
+&lt;p&gt;&lt;strong&gt;快速自测&lt;/strong&gt;：置顶一张卡，再把另一张放到顶端并复制一条新文字。重复复制同一句确认定位原卡，再拖动头像收起展开，检查落点。&lt;/p&gt;
+&lt;p&gt;Render Core 0.6.3 继续作为可选的独立组件提供。&lt;/p&gt;</description>
+      <enclosure url="https://niketupstudio.github.io/kenshi-hub-nas-updates/team-pilot/Kenshi-Hub-NAS-0.2.10-macOS.zip" length="18961274" type="application/octet-stream" sparkle:edSignature="rJVXKnoBn0fZyPxidqsXSMjb+6h/lKCqaoZNk0eUKAp8oT4ERdMuzs5X3bbPoYgITqCc35YpXEKiZdq75VABBg=="></enclosure>
     </item>
   </channel>
 </rss><!-- sparkle-signatures:
-edSignature: iiE5QJKFNp6xxCD5T54YZ5fDzQ1/Xz+Z2VFhKXgtcmp7BU5Iapjl6eSP3RV/T2HXDt5gsD7vmrX2Vojoy1H6AQ==
-length: 1782
+edSignature: g0nYjUSV3W1en2suaYlAp687R8kt6Djx4akEsC6hAbqA+VogGAhTdRIuYJ6lQH+6ipAq1tn6meT8zSBcqqrLCA==
+length: 2102
 -->
