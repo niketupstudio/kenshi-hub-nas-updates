@@ -7,27 +7,27 @@ IMPORTANT: This file was signed by Sparkle. Any modifications to this file requi
     <description>Kenshi Hub NAS 软件更新</description>
     <sparkle:bundleIdentifier>com.vibecontext.hub.nas</sparkle:bundleIdentifier>
     <item>
-      <title>Kenshi Hub NAS 0.2.7</title>
-      <pubDate>Fri, 11 Dec 2026 03:07:08 +0000</pubDate>
-      <sparkle:version>207</sparkle:version>
-      <sparkle:shortVersionString>0.2.7</sparkle:shortVersionString>
+      <title>Kenshi Hub NAS 0.2.8</title>
+      <pubDate>Fri, 11 Dec 2026 07:06:44 +0000</pubDate>
+      <sparkle:version>208</sparkle:version>
+      <sparkle:shortVersionString>0.2.8</sparkle:shortVersionString>
       <sparkle:minimumSystemVersion>14.0.0</sparkle:minimumSystemVersion>
-      <description>&lt;h2&gt;Kenshi Hub NAS 0.2.7&lt;/h2&gt;
+      <description>&lt;h2&gt;Kenshi Hub NAS 0.2.8&lt;/h2&gt;
 &lt;ul&gt;
-&lt;li&gt;剪贴板文字和 TXT 可直接拖成正文。真实 Markdown、JSON 和其他文件保留原名，按附件拖出。&lt;/li&gt;
-&lt;li&gt;HTML 导出可提前预检，圆形状态区分分析、等待、渲染与完成。成片保留原入口名，可从完成勾直接拖出。&lt;/li&gt;
-&lt;li&gt;清理保留可撤回记录，实际移除的托管素材进入废纸篓。Finder 副本确认删除后显示灰卡，NAS 断开时保留记录。&lt;/li&gt;
+&lt;li&gt;渲染底栏按窗口宽度排布，放不下时才显示 +N；正式渲染前可以拖动任务圆调整顺序。&lt;/li&gt;
+&lt;li&gt;渲染时数字圆使用浅底，数字在圆心稳定更新；完成项可点击定位或拖出，处理后其余任务平滑补位。&lt;/li&gt;
+&lt;li&gt;蓝色按钮沿用日常版的收展样式，优化收起与展开时的响应。&lt;/li&gt;
 &lt;/ul&gt;
 &lt;h3&gt;快速自测&lt;/h3&gt;
 &lt;ol&gt;
-&lt;li&gt;拖一段合成文本到空白编辑器，再把测试 Markdown 拖到 Finder，确认正文和原文件名。&lt;/li&gt;
-&lt;li&gt;连交几个 HTML，确认后续任务能先分析。完成后试从打勾圆拖出一个视频。&lt;/li&gt;
-&lt;li&gt;用可丢弃的测试素材操作「清理未保留」，按 ⌘Z 核对恢复。&lt;/li&gt;
-&lt;/ol&gt;</description>
-      <enclosure url="https://niketupstudio.github.io/kenshi-hub-nas-updates/team-pilot/Kenshi-Hub-NAS-0.2.7-macOS.zip" length="18310637" type="application/octet-stream" sparkle:edSignature="Mn/cY5IyzSMYwOMbEwQWHF66qErALO+P86O8Wt8hcd8RbtTKI00psrZvZnbgq/smGN2OqJchtBUeftwTdT/EAw=="></enclosure>
+&lt;li&gt;连续提交两个测试 HTML。另一个任务等待时，拖动任务圆试调顺序，再看正式渲染时百分比是否稳定更新。&lt;/li&gt;
+&lt;li&gt;点一次蓝色按钮收起 Hub，再点悬浮头像展开，确认窗口和箭头回到原位。&lt;/li&gt;
+&lt;/ol&gt;
+&lt;p&gt;Render 核心继续单独更新。&lt;/p&gt;</description>
+      <enclosure url="https://niketupstudio.github.io/kenshi-hub-nas-updates/team-pilot/Kenshi-Hub-NAS-0.2.8-macOS.zip" length="18654851" type="application/octet-stream" sparkle:edSignature="0qpX4bJfXx4fW8Gjii3opNcHZ8l1NZqmiwnv0LvGAMs8JgNbPatij96A4XX6dpG+eia+it67zbgv63W674bMBQ=="></enclosure>
     </item>
   </channel>
 </rss><!-- sparkle-signatures:
-edSignature: 9L0kyCx2gjC09hgdgCs/chQBBvZ8uouNmH5AJNpA9JupGPJInIujEG00Lz5DdFw/kRkGIDvalKEwXjwhcAtSDg==
-length: 2263
+edSignature: C7VJm994lI4+1lRR3xCBBNaqoh3emBOkkd0tFpeCkLfeb4Wl8k4TlfTJmGF0WxmdPcDu6KRLQDsBVcM9RhxhAA==
+length: 2169
 -->
