@@ -7,23 +7,24 @@ IMPORTANT: This file was signed by Sparkle. Any modifications to this file requi
     <description>Kenshi Hub NAS 软件更新</description>
     <sparkle:bundleIdentifier>com.vibecontext.hub.nas</sparkle:bundleIdentifier>
     <item>
-      <title>Kenshi Hub NAS 0.2.10</title>
-      <pubDate>Fri, 11 Dec 2026 09:27:41 +0000</pubDate>
-      <sparkle:version>210</sparkle:version>
-      <sparkle:shortVersionString>0.2.10</sparkle:shortVersionString>
+      <title>Kenshi Hub NAS 0.2.11</title>
+      <pubDate>Wed, 16 Dec 2026 06:54:22 +0000</pubDate>
+      <sparkle:version>211</sparkle:version>
+      <sparkle:shortVersionString>0.2.11</sparkle:shortVersionString>
       <sparkle:minimumSystemVersion>14.0.0</sparkle:minimumSystemVersion>
-      <description>&lt;p&gt;&lt;strong&gt;Kenshi Hub NAS 0.2.10（210）&lt;/strong&gt;&lt;/p&gt;
+      <description>&lt;p&gt;&lt;strong&gt;Kenshi Hub NAS 0.2.11（211）&lt;/strong&gt;&lt;/p&gt;
 &lt;ul&gt;
-&lt;li&gt;全部、星标、指定和同步支持右键置顶或放到顶端。新素材可以超过临时提顶的卡片。&lt;/li&gt;
-&lt;li&gt;重复复制完全相同的素材会直接定位原卡，同窗拖回不会新增卡片。&lt;/li&gt;
-&lt;li&gt;拖动悬浮头像后按新落点展开，原窗口范围内恢复原位，贴边和跨屏时自动适配。&lt;/li&gt;
+&lt;li&gt;点素材底部色条改名后，发送文件、拖出、同步和传到「指定」时都用新名字。原件不变，同名不同内容的副本自动加序号。&lt;/li&gt;
+&lt;li&gt;新图片和「指定」副本使用易读的文件名。旧副本可在「指定 → … → 整理文件名…」预览、确认和恢复。共享文件改名会影响原路径，更新本身不会整理旧文件。&lt;/li&gt;
+&lt;li&gt;收起按钮固定在左上角。拖动悬浮头像后，窗口从新位置展开，收起时回到同一落点。&lt;/li&gt;
 &lt;/ul&gt;
-&lt;p&gt;&lt;strong&gt;快速自测&lt;/strong&gt;：置顶一张卡，再把另一张放到顶端并复制一条新文字。重复复制同一句确认定位原卡，再拖动头像收起展开，检查落点。&lt;/p&gt;
-&lt;p&gt;Render Core 0.6.3 继续作为可选的独立组件提供。&lt;/p&gt;</description>
-      <enclosure url="https://niketupstudio.github.io/kenshi-hub-nas-updates/team-pilot/Kenshi-Hub-NAS-0.2.10-macOS.zip" length="18961274" type="application/octet-stream" sparkle:edSignature="rJVXKnoBn0fZyPxidqsXSMjb+6h/lKCqaoZNk0eUKAp8oT4ERdMuzs5X3bbPoYgITqCc35YpXEKiZdq75VABBg=="></enclosure>
+&lt;p&gt;&lt;strong&gt;快速自测&lt;/strong&gt;&lt;/p&gt;
+&lt;p&gt;把一张测试图片改名后拖到空文件夹，核对名称和扩展名。在「指定」里预览整理清单后点取消，确认原件不变。再拖动头像试一次收展。&lt;/p&gt;
+&lt;p&gt;Render 继续独立提供，未安装的设备可以保持轻量。&lt;/p&gt;</description>
+      <enclosure url="https://niketupstudio.github.io/kenshi-hub-nas-updates/team-pilot/Kenshi-Hub-NAS-0.2.11-macOS.zip" length="19129718" type="application/octet-stream" sparkle:edSignature="g0/ywvJ6xGQ5VLeIWZu+UXecIYHlfCdPo/HS0XYpCYn5HfApa8M81TxrJyfRi4mK1jPLQQQPgMRFWlT9n2t0AQ=="></enclosure>
     </item>
   </channel>
 </rss><!-- sparkle-signatures:
-edSignature: g0nYjUSV3W1en2suaYlAp687R8kt6Djx4akEsC6hAbqA+VogGAhTdRIuYJ6lQH+6ipAq1tn6meT8zSBcqqrLCA==
-length: 2102
+edSignature: 4kc/JsIoSbEujCb2gfg0BxqSrEqTZaJ7ECZt4JvxMkHmJEHRCvNwlPjrAFbHXUwLi0U+h4b7iKQ10h5smg7PCg==
+length: 2334
 -->
