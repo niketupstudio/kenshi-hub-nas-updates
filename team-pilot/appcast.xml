@@ -7,23 +7,22 @@ IMPORTANT: This file was signed by Sparkle. Any modifications to this file requi
     <description>Kenshi Hub NAS 软件更新</description>
     <sparkle:bundleIdentifier>com.vibecontext.hub.nas</sparkle:bundleIdentifier>
     <item>
-      <title>Kenshi Hub NAS 0.2.12</title>
-      <pubDate>Sun, 20 Dec 2026 05:00:31 +0000</pubDate>
-      <sparkle:version>212</sparkle:version>
-      <sparkle:shortVersionString>0.2.12</sparkle:shortVersionString>
+      <title>Kenshi Hub NAS 0.2.13</title>
+      <pubDate>Wed, 23 Dec 2026 11:06:27 +0000</pubDate>
+      <sparkle:version>213</sparkle:version>
+      <sparkle:shortVersionString>0.2.13</sparkle:shortVersionString>
       <sparkle:minimumSystemVersion>14.0.0</sparkle:minimumSystemVersion>
-      <description>&lt;p&gt;&lt;strong&gt;Kenshi Hub NAS 0.2.12（212）&lt;/strong&gt;&lt;/p&gt;
+      <description>&lt;h3&gt;Kenshi Hub NAS 0.2.13 · HTML 实时预览&lt;/h3&gt;
 &lt;ul&gt;
-&lt;li&gt;两台 Mac 同时开启接力和 Hub 同步时，带接力标记的内容只在本机收录，避免再次转发。&lt;/li&gt;
-&lt;li&gt;同组同步收到相同内容时，复用本机已有的可用卡片，保留改名和星标，并显示「已去重」。历史重复卡片不会自动删除。&lt;/li&gt;
-&lt;li&gt;同名不同内容仍分别保留，也可以用「发送到」主动重复发送。&lt;/li&gt;
+&lt;li&gt;选中 HTML 或 HTM 文件按空格即可预览动画，无需安装 Render 或导出视频。&lt;/li&gt;
+&lt;li&gt;支持定位的页面可以拖动时间轴、暂停、续播和重播。部分内置播放器会切换到 Hub 播放条，减少画面遮挡。&lt;/li&gt;
+&lt;li&gt;请仅预览可信的共享文件。外链资源受限，无法定位时保留网页预览。双击仍可在浏览器中打开。&lt;/li&gt;
 &lt;/ul&gt;
-&lt;p&gt;&lt;strong&gt;快速自测&lt;/strong&gt;&lt;/p&gt;
-&lt;p&gt;两台 Mac 都更新后，在同一小组开启同步收录和系统接力。在一台复制一行全新的测试文字，再到另一台粘贴并重新复制，两边的同步页应各只有一张对应卡片。改一个字再复制，应各新增一张。&lt;/p&gt;</description>
-      <enclosure url="https://niketupstudio.github.io/kenshi-hub-nas-updates/team-pilot/Kenshi-Hub-NAS-0.2.12-macOS.zip" length="19190557" type="application/octet-stream" sparkle:edSignature="STFoM/i1rZqqf9X09fQuyDG90adUqpB7JjC7wmfjVu4FMdzw2Uq7qknWavH7La/ZkuKHIvg8T2+M3ht2TZlCBw=="></enclosure>
+&lt;p&gt;&lt;strong&gt;快速自测&lt;/strong&gt;　打开一份本地 HTML 动画，按空格暂停，往回拖动进度条，再按空格续播。滚轮缩放，Esc 关闭。&lt;/p&gt;</description>
+      <enclosure url="https://niketupstudio.github.io/kenshi-hub-nas-updates/team-pilot/Kenshi-Hub-NAS-0.2.13-macOS.zip" length="19310204" type="application/octet-stream" sparkle:edSignature="LiBIfTXF/0l51fRx+tYFL4Pvus+s8z/OTfVac+d4fpAkVAo/oLEdFNcl0rOPuP+E7MV+PI7Pnn51hmT0zvLJBA=="></enclosure>
     </item>
   </channel>
 </rss><!-- sparkle-signatures:
-edSignature: fpLpFiKd1+T0DWAIphsPj9e18KADkWQsfWLWsO1ZG0Jj8VB+5weBo11okFoeqcGBxCa12Wff/rONwsT1AydAAA==
-length: 2186
+edSignature: QHEtmjLemA/UbDV0rUppl4ipmx6okEGAmarhVfALFN41ubSaKYBCZ+UsvR7q/ZjbiRs5ca6yB3jirTta5xbvBg==
+length: 2026
 -->
