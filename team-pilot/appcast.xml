@@ -7,22 +7,22 @@ IMPORTANT: This file was signed by Sparkle. Any modifications to this file requi
     <description>Kenshi Hub NAS 软件更新</description>
     <sparkle:bundleIdentifier>com.vibecontext.hub.nas</sparkle:bundleIdentifier>
     <item>
-      <title>Kenshi Hub NAS 0.2.13</title>
-      <pubDate>Wed, 23 Dec 2026 11:06:27 +0000</pubDate>
-      <sparkle:version>213</sparkle:version>
-      <sparkle:shortVersionString>0.2.13</sparkle:shortVersionString>
+      <title>Kenshi Hub NAS 0.2.14</title>
+      <pubDate>Thu, 24 Dec 2026 10:50:21 +0000</pubDate>
+      <sparkle:version>214</sparkle:version>
+      <sparkle:shortVersionString>0.2.14</sparkle:shortVersionString>
       <sparkle:minimumSystemVersion>14.0.0</sparkle:minimumSystemVersion>
-      <description>&lt;h3&gt;Kenshi Hub NAS 0.2.13 · HTML 实时预览&lt;/h3&gt;
+      <description>&lt;h3&gt;Kenshi Hub NAS 0.2.14 · 自适应素材墙与集合&lt;/h3&gt;
 &lt;ul&gt;
-&lt;li&gt;选中 HTML 或 HTM 文件按空格即可预览动画，无需安装 Render 或导出视频。&lt;/li&gt;
-&lt;li&gt;支持定位的页面可以拖动时间轴、暂停、续播和重播。部分内置播放器会切换到 Hub 播放条，减少画面遮挡。&lt;/li&gt;
-&lt;li&gt;请仅预览可信的共享文件。外链资源受限，无法定位时保留网页预览。双击仍可在浏览器中打开。&lt;/li&gt;
+&lt;li&gt;拖动窗口边缘可调整宽高，素材墙自动变为三至五列。悬浮头像可换成文件夹，也能选择收起后的落点。&lt;/li&gt;
+&lt;li&gt;按时间、类型或手动分区，点缩略图展开。选中多项按回车建立集合。双方更新后，重复发送相同素材可提醒对方查看原卡片。&lt;/li&gt;
+&lt;li&gt;图片和 Markdown 按附件拖出，TXT 和文字按正文处理。部分聊天框只接收附件，可在「设置 → 剪贴板」开启辅助功能，或选择自动复制正文。&lt;/li&gt;
 &lt;/ul&gt;
-&lt;p&gt;&lt;strong&gt;快速自测&lt;/strong&gt;　打开一份本地 HTML 动画，按空格暂停，往回拖动进度条，再按空格续播。滚轮缩放，Esc 关闭。&lt;/p&gt;</description>
-      <enclosure url="https://niketupstudio.github.io/kenshi-hub-nas-updates/team-pilot/Kenshi-Hub-NAS-0.2.13-macOS.zip" length="19310204" type="application/octet-stream" sparkle:edSignature="LiBIfTXF/0l51fRx+tYFL4Pvus+s8z/OTfVac+d4fpAkVAo/oLEdFNcl0rOPuP+E7MV+PI7Pnn51hmT0zvLJBA=="></enclosure>
+&lt;p&gt;&lt;strong&gt;快速自测&lt;/strong&gt;　收展窗口两次，复制并粘贴一行测试文字。将图片、MD 和 TXT 的集合拖到已聚焦的空白聊天框，核对附件和正文，无需发送。再和同组设备互传一个测试文件，核对文件名与内容。&lt;/p&gt;</description>
+      <enclosure url="https://niketupstudio.github.io/kenshi-hub-nas-updates/team-pilot/Kenshi-Hub-NAS-0.2.14-macOS.zip" length="20804526" type="application/octet-stream" sparkle:edSignature="BpuuJqedYUHlzMO9i2Vle1RBnFOzxW84sWexgPZRjPlfA98ssmuzCEnFK85bebIRvRA8hLTVvpNG1+AlXPKzBQ=="></enclosure>
     </item>
   </channel>
 </rss><!-- sparkle-signatures:
-edSignature: QHEtmjLemA/UbDV0rUppl4ipmx6okEGAmarhVfALFN41ubSaKYBCZ+UsvR7q/ZjbiRs5ca6yB3jirTta5xbvBg==
-length: 2026
+edSignature: TC8eAPCe1NJhSTWTL+mnW2TshQt0W3S/Xkl2Orvpig/rzzJQSE13kCVt6o8gWj/cS/hcFzG7ghrL46yd9QMhAA==
+length: 2272
 -->
