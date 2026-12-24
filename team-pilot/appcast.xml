@@ -7,22 +7,22 @@ IMPORTANT: This file was signed by Sparkle. Any modifications to this file requi
     <description>Kenshi Hub NAS 软件更新</description>
     <sparkle:bundleIdentifier>com.vibecontext.hub.nas</sparkle:bundleIdentifier>
     <item>
-      <title>Kenshi Hub NAS 0.2.15</title>
-      <pubDate>Thu, 24 Dec 2026 11:15:46 +0000</pubDate>
-      <sparkle:version>215</sparkle:version>
-      <sparkle:shortVersionString>0.2.15</sparkle:shortVersionString>
+      <title>Kenshi Hub NAS 0.2.16</title>
+      <pubDate>Thu, 24 Dec 2026 13:04:33 +0000</pubDate>
+      <sparkle:version>216</sparkle:version>
+      <sparkle:shortVersionString>0.2.16</sparkle:shortVersionString>
       <sparkle:minimumSystemVersion>14.0.0</sparkle:minimumSystemVersion>
-      <description>&lt;p&gt;&lt;strong&gt;Kenshi Hub NAS 0.2.15 · 公网更新与备用线路&lt;/strong&gt;&lt;/p&gt;
+      <description>&lt;p&gt;&lt;strong&gt;Kenshi Hub NAS 0.2.16 · 找回原文件与重复收录修复&lt;/strong&gt;&lt;/p&gt;
 &lt;ul&gt;
-&lt;li&gt;小组更新通过互联网获取，无需连接公司网络或 NAS。共享盘只用于提前提醒。&lt;/li&gt;
-&lt;li&gt;主线路检查更新遇到连接错误时，自动尝试备用线路一次。下载时如果主线路中断，可点击「备用源重试」。&lt;/li&gt;
-&lt;li&gt;两条线路使用相同的签名校验。检查到新版后由你决定是否安装。&lt;/li&gt;
+&lt;li&gt;找不到原文件时，点击卡片中央的暗朱红色感叹号，查看上次位置、复制路径或选择找回的文件。&lt;/li&gt;
+&lt;li&gt;重新导入内容一致的文件时，优先恢复原卡片，保留星标、分区和集合。只有同名不会自动替换。&lt;/li&gt;
+&lt;li&gt;减少多图和集合拖到其他应用后重复出现在素材墙的问题。&lt;/li&gt;
 &lt;/ul&gt;
-&lt;p&gt;&lt;strong&gt;快速自测&lt;/strong&gt;　安装后打开「设置 → 通用」，确认版本 0.2.15（215）。在外网点击「检查更新」，核对显示结果，确认原有素材和小组仍在。&lt;/p&gt;</description>
-      <enclosure url="https://niketupstudio.github.io/kenshi-hub-nas-updates/team-pilot/Kenshi-Hub-NAS-0.2.15-macOS.zip" length="20811653" type="application/octet-stream" sparkle:edSignature="eppUuRcID9tfRoyfPc6EhYvK7vmg9Q7V+dN3XpLQx0qy+SJl8ZIXRLAIy15NgDpLxZqhpNwXgiUUl3klYpK0BQ=="></enclosure>
+&lt;p&gt;&lt;strong&gt;快速自测&lt;/strong&gt;　用测试文件建立星标，移走文件后点感叹号查看原路径。将同一文件改名后重新拖入，确认原卡片恢复、星标保留、数量不增加。&lt;/p&gt;</description>
+      <enclosure url="https://niketupstudio.github.io/kenshi-hub-nas-updates/team-pilot/Kenshi-Hub-NAS-0.2.16-macOS.zip" length="20926365" type="application/octet-stream" sparkle:edSignature="y0gK6IJ19vbF8cabQpRSC8EIHcDDKQKyg02IfYo5kB871zZooqwYmS60S5AzU/phT8BwR7X566PPeVpoH7xeAA=="></enclosure>
     </item>
   </channel>
 </rss><!-- sparkle-signatures:
-edSignature: +po0AgHuij2auux9FclE8yvU6V55K76AM4iRIzhvBFkrYN4etN3Oz3/psq0VMTszj2Lx9UEJkKGdGfuV2bRcDw==
-length: 2072
+edSignature: Vpps6+x8cZVcsc1i+Cid+kk6jfAb/WvqIQ6bx4/uKpJUuuaFz+/yIZaRCQ6eDk2fYCG/G3TmFcg0XQiDrZ8iDA==
+length: 2089
 -->
