@@ -7,22 +7,22 @@ IMPORTANT: This file was signed by Sparkle. Any modifications to this file requi
     <description>Kenshi Hub NAS 软件更新</description>
     <sparkle:bundleIdentifier>com.vibecontext.hub.nas</sparkle:bundleIdentifier>
     <item>
-      <title>Kenshi Hub NAS 0.2.16</title>
-      <pubDate>Thu, 24 Dec 2026 13:04:33 +0000</pubDate>
-      <sparkle:version>216</sparkle:version>
-      <sparkle:shortVersionString>0.2.16</sparkle:shortVersionString>
+      <title>Kenshi Hub NAS 0.2.17</title>
+      <pubDate>Fri, 25 Dec 2026 02:46:55 +0000</pubDate>
+      <sparkle:version>217</sparkle:version>
+      <sparkle:shortVersionString>0.2.17</sparkle:shortVersionString>
       <sparkle:minimumSystemVersion>14.0.0</sparkle:minimumSystemVersion>
-      <description>&lt;p&gt;&lt;strong&gt;Kenshi Hub NAS 0.2.16 · 找回原文件与重复收录修复&lt;/strong&gt;&lt;/p&gt;
+      <description>&lt;p&gt;&lt;strong&gt;Kenshi Hub NAS 0.2.17 · 头像留在桌面&lt;/strong&gt;&lt;/p&gt;
 &lt;ul&gt;
-&lt;li&gt;找不到原文件时，点击卡片中央的暗朱红色感叹号，查看上次位置、复制路径或选择找回的文件。&lt;/li&gt;
-&lt;li&gt;重新导入内容一致的文件时，优先恢复原卡片，保留星标、分区和集合。只有同名不会自动替换。&lt;/li&gt;
-&lt;li&gt;减少多图和集合拖到其他应用后重复出现在素材墙的问题。&lt;/li&gt;
+&lt;li&gt;在「设置 → 悬浮头像」开启「头像留在桌面」，收起后可用其他窗口盖住头像。默认保留原来的悬浮方式。&lt;/li&gt;
+&lt;li&gt;遇到公网更新连接中断时自动重试，重新联网后再次检查。可在通用设置查看更新结果。&lt;/li&gt;
+&lt;li&gt;小组成员状态区分离线和同步就绪，方便判断当前能否互传。&lt;/li&gt;
 &lt;/ul&gt;
-&lt;p&gt;&lt;strong&gt;快速自测&lt;/strong&gt;　用测试文件建立星标，移走文件后点感叹号查看原路径。将同一文件改名后重新拖入，确认原卡片恢复、星标保留、数量不增加。&lt;/p&gt;</description>
-      <enclosure url="https://niketupstudio.github.io/kenshi-hub-nas-updates/team-pilot/Kenshi-Hub-NAS-0.2.16-macOS.zip" length="20926365" type="application/octet-stream" sparkle:edSignature="y0gK6IJ19vbF8cabQpRSC8EIHcDDKQKyg02IfYo5kB871zZooqwYmS60S5AzU/phT8BwR7X566PPeVpoH7xeAA=="></enclosure>
+&lt;p&gt;&lt;strong&gt;快速自测&lt;/strong&gt;　开启新选项后收起 Hub，让普通窗口挡住头像。连按两次左 Command 或按 ⌃⌥H，确认面板显示在前面，再收起回到桌面。更新后如系统提示，请重新确认相关权限。&lt;/p&gt;</description>
+      <enclosure url="https://niketupstudio.github.io/kenshi-hub-nas-updates/team-pilot/Kenshi-Hub-NAS-0.2.17-macOS.zip" length="20956478" type="application/octet-stream" sparkle:edSignature="MzDikyW9QqcDvssfnZfJVSGTFbR9/lLW0q4oXcuUQdCFIkt9yw6CCbbSR9q+DhIsEdiW+M86CuTlSh5yAFM1BQ=="></enclosure>
     </item>
   </channel>
 </rss><!-- sparkle-signatures:
-edSignature: Vpps6+x8cZVcsc1i+Cid+kk6jfAb/WvqIQ6bx4/uKpJUuuaFz+/yIZaRCQ6eDk2fYCG/G3TmFcg0XQiDrZ8iDA==
-length: 2089
+edSignature: La/u2A2RB3d1AzkJNmngjizH0dAQqfJ++bl4Xupetwi07yZWmmRtz1qdlZgXvWkGkYVGeYTEwnNpK6tlYvkqAQ==
+length: 2118
 -->
