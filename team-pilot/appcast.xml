@@ -7,22 +7,22 @@ IMPORTANT: This file was signed by Sparkle. Any modifications to this file requi
     <description>Kenshi Hub NAS 软件更新</description>
     <sparkle:bundleIdentifier>com.vibecontext.hub.nas</sparkle:bundleIdentifier>
     <item>
-      <title>Kenshi Hub NAS 0.2.17</title>
-      <pubDate>Fri, 25 Dec 2026 02:46:55 +0000</pubDate>
-      <sparkle:version>217</sparkle:version>
-      <sparkle:shortVersionString>0.2.17</sparkle:shortVersionString>
+      <title>Kenshi Hub NAS 0.2.18</title>
+      <pubDate>Fri, 25 Dec 2026 06:34:28 +0000</pubDate>
+      <sparkle:version>218</sparkle:version>
+      <sparkle:shortVersionString>0.2.18</sparkle:shortVersionString>
       <sparkle:minimumSystemVersion>14.0.0</sparkle:minimumSystemVersion>
-      <description>&lt;p&gt;&lt;strong&gt;Kenshi Hub NAS 0.2.17 · 头像留在桌面&lt;/strong&gt;&lt;/p&gt;
+      <description>&lt;h3&gt;Kenshi Hub NAS 0.2.18&lt;/h3&gt;
 &lt;ul&gt;
-&lt;li&gt;在「设置 → 悬浮头像」开启「头像留在桌面」，收起后可用其他窗口盖住头像。默认保留原来的悬浮方式。&lt;/li&gt;
-&lt;li&gt;遇到公网更新连接中断时自动重试，重新联网后再次检查。可在通用设置查看更新结果。&lt;/li&gt;
-&lt;li&gt;小组成员状态区分离线和同步就绪，方便判断当前能否互传。&lt;/li&gt;
+&lt;li&gt;小组更新改用固定签名。首次从旧版切换时，可能需要在「设置 → 剪贴板 → 混拖正文」重新开启辅助功能。无需安装证书。&lt;/li&gt;
+&lt;li&gt;自适应素材墙支持拖动分类和多选移动，点击封面展开分区。无限画布支持框选建分区。&lt;/li&gt;
+&lt;li&gt;支持导入 SVG。双方升级后，局域网传送的集合在对方仍显示为一张集合卡片。&lt;/li&gt;
 &lt;/ul&gt;
-&lt;p&gt;&lt;strong&gt;快速自测&lt;/strong&gt;　开启新选项后收起 Hub，让普通窗口挡住头像。连按两次左 Command 或按 ⌃⌥H，确认面板显示在前面，再收起回到桌面。更新后如系统提示，请重新确认相关权限。&lt;/p&gt;</description>
-      <enclosure url="https://niketupstudio.github.io/kenshi-hub-nas-updates/team-pilot/Kenshi-Hub-NAS-0.2.17-macOS.zip" length="20956478" type="application/octet-stream" sparkle:edSignature="MzDikyW9QqcDvssfnZfJVSGTFbR9/lLW0q4oXcuUQdCFIkt9yw6CCbbSR9q+DhIsEdiW+M86CuTlSh5yAFM1BQ=="></enclosure>
+&lt;p&gt;&lt;b&gt;快速自测&lt;/b&gt;　拖动素材，移入底部「分类」，在分区高亮后松手。再打开空白聊天输入框，试拖含图片、MD 和 TXT 的集合，确认附件和正文，不必发送。&lt;/p&gt;</description>
+      <enclosure url="https://niketupstudio.github.io/kenshi-hub-nas-updates/team-pilot/Kenshi-Hub-NAS-0.2.18-macOS.zip" length="21181716" type="application/octet-stream" sparkle:edSignature="m5fQ8MuUdrKVMEfGHXchykTbk5pPfl2lyOtzFabU5Y1P3NeBJIrj/Ak6kOFi5PWNutZzimKJNufwbiTzmh8BBA=="></enclosure>
     </item>
   </channel>
 </rss><!-- sparkle-signatures:
-edSignature: La/u2A2RB3d1AzkJNmngjizH0dAQqfJ++bl4Xupetwi07yZWmmRtz1qdlZgXvWkGkYVGeYTEwnNpK6tlYvkqAQ==
-length: 2118
+edSignature: sHk0bzaGm3YIEdXWn2LcpmWuxsUafRljxcmKPx7z/ErwIyJ67J7lCeScfpfdj7ExI7eoZWzGDdRm6+OxIaucCw==
+length: 2073
 -->
