@@ -7,22 +7,22 @@ IMPORTANT: This file was signed by Sparkle. Any modifications to this file requi
     <description>Kenshi Hub NAS 软件更新</description>
     <sparkle:bundleIdentifier>com.vibecontext.hub.nas</sparkle:bundleIdentifier>
     <item>
-      <title>Kenshi Hub NAS 0.3.00</title>
-      <pubDate>Wed, 30 Dec 2026 05:55:09 +0000</pubDate>
-      <sparkle:version>220</sparkle:version>
-      <sparkle:shortVersionString>0.3.00</sparkle:shortVersionString>
+      <title>Kenshi Hub NAS 0.3.01</title>
+      <pubDate>Wed, 30 Dec 2026 09:40:05 +0000</pubDate>
+      <sparkle:version>221</sparkle:version>
+      <sparkle:shortVersionString>0.3.01</sparkle:shortVersionString>
       <sparkle:minimumSystemVersion>14.0.0</sparkle:minimumSystemVersion>
-      <description>&lt;h3&gt;Kenshi Hub NAS 0.3.00&lt;/h3&gt;
+      <description>&lt;h3&gt;Kenshi Hub NAS 0.3.01&lt;/h3&gt;
 &lt;ul&gt;
-&lt;li&gt;同步页支持拖动框选、⌘ 多选和批量复制。选好多项后按回车即可创建集合。同步集合按小队保存在本机，解散后原素材仍在。&lt;/li&gt;
-&lt;li&gt;集合名称与红色 Collection 标识改为底部同行，给预览图留出更多空间。紧凑视图能显示更多卡片，拖到底栏中央可以选择分区。&lt;/li&gt;
-&lt;li&gt;⌘F 可按名称、发件人和类型查找素材、指定文件和同步副本。设置中分开了团队设置和小队管理，支持搜索常用选项。&lt;/li&gt;
+&lt;li&gt;选中一个集合按空格预览，再按一次收起本次打开的图片和文字。普通框选图片仍逐张关闭，视频和支持播放的 HTML 可用空格播放、暂停。&lt;/li&gt;
+&lt;li&gt;双方更新后，发送集合会保留集合名、成员显示名和封面顺序。重复广播同一集合时，对方可直接定位已有卡片。投送和渲染进度在窗口底部显示。&lt;/li&gt;
+&lt;li&gt;优化大素材墙的加载与滚动。预览超过 10 项时用左右方向键翻页。右键「打开位置」可在 Finder 定位素材，新窗口权限可在「收录与存储」中设置。&lt;/li&gt;
 &lt;/ul&gt;
-&lt;p&gt;&lt;b&gt;快速自测&lt;/b&gt;　在同步页从空白处框选几张图片，按回车建集合。点击卡片左下角可改名，按 ⌘C 复制集合后，可在 Finder 的目标文件夹按 ⌘V 粘贴。&lt;/p&gt;</description>
-      <enclosure url="https://niketupstudio.github.io/kenshi-hub-nas-updates/team-pilot/Kenshi-Hub-NAS-0.3.00-macOS.zip" length="23415874" type="application/octet-stream" sparkle:edSignature="LvoHN5wIR3PvTve3PiY8hs1XvQo2UM5mvFdXMTpov2Gag9UbmywRuWLHLGsMQAg/ObQ89cRb6UlgLNxsB5KVBw=="></enclosure>
+&lt;p&gt;&lt;b&gt;快速自测&lt;/b&gt;　选中含图片和文字的集合，连续按两次空格，确认预览展开后能一起收起。&lt;/p&gt;</description>
+      <enclosure url="https://niketupstudio.github.io/kenshi-hub-nas-updates/team-pilot/Kenshi-Hub-NAS-0.3.01-macOS.zip" length="23724126" type="application/octet-stream" sparkle:edSignature="MsXQB5o0f1BxKvKt0RXxbexz4KCS9bYGt/5lRGNtPV09Tmn4sICalyiUDPPlFjo2/RPpn1FaWqzGQxtg51VODg=="></enclosure>
     </item>
   </channel>
 </rss><!-- sparkle-signatures:
-edSignature: eYZ2xLywKbzIdPFlEXX1BYORvq4EGaMHYfrrxh2xEjPTE0S+R9BmHN4SCeoQ0+gY3XT3Q5CDoA1lfLHkVxcpCg==
-length: 2176
+edSignature: H7PU5bBdDXVNfPTNoYXgJ77JTN44m/ZwvS7Y6//qK+DG+l6WP+OfDcPtePWW7HGOMRaNePNxAzqqevkVafA6Bw==
+length: 2177
 -->
