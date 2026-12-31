@@ -7,21 +7,21 @@ IMPORTANT: This file was signed by Sparkle. Any modifications to this file requi
     <description>Kenshi Hub NAS 软件更新</description>
     <sparkle:bundleIdentifier>com.vibecontext.hub.nas</sparkle:bundleIdentifier>
     <item>
-      <title>Kenshi Hub NAS 0.3.02</title>
-      <pubDate>Thu, 31 Dec 2026 08:31:32 +0000</pubDate>
-      <sparkle:version>222</sparkle:version>
-      <sparkle:shortVersionString>0.3.02</sparkle:shortVersionString>
+      <title>Kenshi Hub NAS 0.3.03</title>
+      <pubDate>Thu, 31 Dec 2026 10:19:00 +0000</pubDate>
+      <sparkle:version>223</sparkle:version>
+      <sparkle:shortVersionString>0.3.03</sparkle:shortVersionString>
       <sparkle:minimumSystemVersion>14.0.0</sparkle:minimumSystemVersion>
-      <description>&lt;h3&gt;Kenshi Hub NAS 0.3.02&lt;/h3&gt;
+      <description>&lt;h3&gt;Kenshi Hub NAS 0.3.03&lt;/h3&gt;
 &lt;ul&gt;
-&lt;li&gt;画布可以按时间段、日期或类型整理。跨线拖动单张素材、多选或集合，位置会分别记住。按住 ⌘ 滚动可围绕鼠标缩放，悬浮工具栏新增搜索。&lt;/li&gt;
-&lt;li&gt;拖出预览跟随指针，「打开位置」优先在屏幕左下角显示 Finder。优化慢速共享目录刷新、断线重连、广播去重和清理保护。&lt;/li&gt;
-&lt;li&gt;快速自测：进入画布，按类型排列，拖动一张卡片，再按 ⌘Z 撤销。点下方放大镜，输入 PNG 查找素材。&lt;/li&gt;
+&lt;li&gt;常规收录、导入和复制成功时不再弹窗。短时间导入不再闪现进度条。&lt;/li&gt;
+&lt;li&gt;更新按钮在底部居中。保留异常、权限和撤销提醒，正文未送达时可在上方补救。&lt;/li&gt;
+&lt;li&gt;快速自测：导入一张图片，确认没有“导入完成”弹窗。移除这张图片后按 ⌘Z，确认图片恢复且撤销提示消失。&lt;/li&gt;
 &lt;/ul&gt;</description>
-      <enclosure url="https://niketupstudio.github.io/kenshi-hub-nas-updates/team-pilot/Kenshi-Hub-NAS-0.3.02-macOS.zip" length="23938052" type="application/octet-stream" sparkle:edSignature="94/MAh6PQfqCN/j6sS0x7RzwscZTajqrPN+E6qaaLtL3+LhnAz7FaA0rBYwbOqoSkaNxKnBFfvGQBMI24RdgCg=="></enclosure>
+      <enclosure url="https://niketupstudio.github.io/kenshi-hub-nas-updates/team-pilot/Kenshi-Hub-NAS-0.3.03-macOS.zip" length="23926974" type="application/octet-stream" sparkle:edSignature="ygwOvJET4IgfmwpYz0SaWKbI4g2QbwZ8sCwktgS+hru4wsFkv3R9ZCeW7KtlZrla6esFkPdcWmGbBid+b2HECw=="></enclosure>
     </item>
   </channel>
 </rss><!-- sparkle-signatures:
-edSignature: ZAmlc99ZRLjyY8zAlwKKj5m+DFr3l6+F+77Fse4tq1HBCgfcB7CAprN6nNgg4iXJ94J9EMsEsVuP9uRppOaFCg==
-length: 1942
+edSignature: VvhK2ZBQvXGLGjiGNgNc1NQLz/AxaLUkLcCLRBps5295v3qg3/rs6wlq4GyXS3FWAf6LX04f89CGbjW7QE2yAQ==
+length: 1801
 -->
