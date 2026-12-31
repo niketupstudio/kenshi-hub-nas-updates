@@ -7,22 +7,21 @@ IMPORTANT: This file was signed by Sparkle. Any modifications to this file requi
     <description>Kenshi Hub NAS 软件更新</description>
     <sparkle:bundleIdentifier>com.vibecontext.hub.nas</sparkle:bundleIdentifier>
     <item>
-      <title>Kenshi Hub NAS 0.3.01</title>
-      <pubDate>Wed, 30 Dec 2026 09:40:05 +0000</pubDate>
-      <sparkle:version>221</sparkle:version>
-      <sparkle:shortVersionString>0.3.01</sparkle:shortVersionString>
+      <title>Kenshi Hub NAS 0.3.02</title>
+      <pubDate>Thu, 31 Dec 2026 08:31:32 +0000</pubDate>
+      <sparkle:version>222</sparkle:version>
+      <sparkle:shortVersionString>0.3.02</sparkle:shortVersionString>
       <sparkle:minimumSystemVersion>14.0.0</sparkle:minimumSystemVersion>
-      <description>&lt;h3&gt;Kenshi Hub NAS 0.3.01&lt;/h3&gt;
+      <description>&lt;h3&gt;Kenshi Hub NAS 0.3.02&lt;/h3&gt;
 &lt;ul&gt;
-&lt;li&gt;选中一个集合按空格预览，再按一次收起本次打开的图片和文字。普通框选图片仍逐张关闭，视频和支持播放的 HTML 可用空格播放、暂停。&lt;/li&gt;
-&lt;li&gt;双方更新后，发送集合会保留集合名、成员显示名和封面顺序。重复广播同一集合时，对方可直接定位已有卡片。投送和渲染进度在窗口底部显示。&lt;/li&gt;
-&lt;li&gt;优化大素材墙的加载与滚动。预览超过 10 项时用左右方向键翻页。右键「打开位置」可在 Finder 定位素材，新窗口权限可在「收录与存储」中设置。&lt;/li&gt;
-&lt;/ul&gt;
-&lt;p&gt;&lt;b&gt;快速自测&lt;/b&gt;　选中含图片和文字的集合，连续按两次空格，确认预览展开后能一起收起。&lt;/p&gt;</description>
-      <enclosure url="https://niketupstudio.github.io/kenshi-hub-nas-updates/team-pilot/Kenshi-Hub-NAS-0.3.01-macOS.zip" length="23724126" type="application/octet-stream" sparkle:edSignature="MsXQB5o0f1BxKvKt0RXxbexz4KCS9bYGt/5lRGNtPV09Tmn4sICalyiUDPPlFjo2/RPpn1FaWqzGQxtg51VODg=="></enclosure>
+&lt;li&gt;画布可以按时间段、日期或类型整理。跨线拖动单张素材、多选或集合，位置会分别记住。按住 ⌘ 滚动可围绕鼠标缩放，悬浮工具栏新增搜索。&lt;/li&gt;
+&lt;li&gt;拖出预览跟随指针，「打开位置」优先在屏幕左下角显示 Finder。优化慢速共享目录刷新、断线重连、广播去重和清理保护。&lt;/li&gt;
+&lt;li&gt;快速自测：进入画布，按类型排列，拖动一张卡片，再按 ⌘Z 撤销。点下方放大镜，输入 PNG 查找素材。&lt;/li&gt;
+&lt;/ul&gt;</description>
+      <enclosure url="https://niketupstudio.github.io/kenshi-hub-nas-updates/team-pilot/Kenshi-Hub-NAS-0.3.02-macOS.zip" length="23938052" type="application/octet-stream" sparkle:edSignature="94/MAh6PQfqCN/j6sS0x7RzwscZTajqrPN+E6qaaLtL3+LhnAz7FaA0rBYwbOqoSkaNxKnBFfvGQBMI24RdgCg=="></enclosure>
     </item>
   </channel>
 </rss><!-- sparkle-signatures:
-edSignature: H7PU5bBdDXVNfPTNoYXgJ77JTN44m/ZwvS7Y6//qK+DG+l6WP+OfDcPtePWW7HGOMRaNePNxAzqqevkVafA6Bw==
-length: 2177
+edSignature: ZAmlc99ZRLjyY8zAlwKKj5m+DFr3l6+F+77Fse4tq1HBCgfcB7CAprN6nNgg4iXJ94J9EMsEsVuP9uRppOaFCg==
+length: 1942
 -->
